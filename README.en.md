@@ -252,6 +252,10 @@ adaptation, hosted workflows, enterprise support, template packs, and voluntary
 sponsorship rather than restricting use of the core skill. See
 [COMMERCIAL.md](COMMERCIAL.md).
 
+## Acknowledgments
+
+Thanks to the [Academic Skills team](https://github.com/zLanqing/codex-claude-academic-skills#%E8%87%B4%E8%B0%A2) for crediting this project as a design reference in their README. Their Office Academic Skill [reuses several of our thesis-defense PPTX scripts](https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f/office-academic-skill/references/thesis-defense-pptx/scripts) and shows how they can fit into a broader academic workflow.
+
 ## Community
 
 [LINUX DO — 中文开发者社区](https://linux.do/)
