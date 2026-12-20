@@ -199,6 +199,10 @@ Apache-2.0 允许使用、修改、分发、私有使用和商业使用，但需
 
 项目的商业化方向不是限制核心 skill 的使用，而是围绕服务、定制模板适配、托管流程、企业支持、模板包和自愿赞助来实现可持续发展。详见 [COMMERCIAL.md](COMMERCIAL.md)。
 
+## 致谢
+
+感谢 [Academic Skills 团队](https://github.com/zLanqing/codex-claude-academic-skills#%E8%87%B4%E8%B0%A2)在 README 中将本项目列为设计参考并注明来源。它的 Office Academic Skill [复用了本项目的部分答辩 PPTX 脚本](https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f/office-academic-skill/references/thesis-defense-pptx/scripts)，也提供了一个把这些工具用在更广泛学术工作流中的例子。
+
 ## 社区
 
 [LINUX DO — 中文开发者社区](https://linux.do/)
